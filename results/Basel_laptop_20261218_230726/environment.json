@@ -1,0 +1,152 @@
+{
+  "label": "Basel laptop",
+  "smoke_test_only": false,
+  "run_started_local": "20261218_230726",
+  "machine": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "logical_cpu_count": 16,
+    "python": "3.14.5",
+    "computer": {
+      "Manufacturer": "ASUSTeK COMPUTER INC.",
+      "Model": "ASUS TUF Dash F15 FX517ZR_FX517ZR",
+      "TotalPhysicalMemory": 16782184448
+    },
+    "cpu": {
+      "Name": "12th Gen Intel(R) Core(TM) i7-12650H",
+      "NumberOfCores": 10,
+      "NumberOfLogicalProcessors": 16,
+      "MaxClockSpeed": 2300,
+      "L2CacheSize": 9728,
+      "L3CacheSize": 24576
+    },
+    "os_detail": {
+      "Caption": "Microsoft Windows 11 Home Single Language",
+      "Version": "10.0.26300",
+      "BuildNumber": "26300"
+    },
+    "power_scheme": "Power Scheme GUID: 6fecc5ae-f350-48a5-b669-b472cb895ccf  (Turbo)",
+    "power": {
+      "on_ac_power": true,
+      "battery_percent": 63
+    }
+  },
+  "cpu_busy_percent_before_start": 8.92,
+  "compiler": "g++.EXE (GCC) 13.2.0",
+  "compiler_path": "C:\\MinGW\\bin\\g++.EXE",
+  "compile_flags": [
+    "-std=c++20",
+    "-O3",
+    "-fno-optimize-sibling-calls",
+    "-DNDEBUG",
+    "-Wall",
+    "-Wextra",
+    "-Wpedantic"
+  ],
+  "clock": "QueryPerformanceCounter",
+  "pinned_to_one_logical_cpu": true,
+  "sorts_per_batch": "32 for up to 1,000 keys, one above 1,000 keys",
+  "sessions_count": 5,
+  "measured_pairs_per_array_per_session": 4,
+  "warmup_pairs_per_array_per_session": 1,
+  "between_session_pause_seconds": 8,
+  "busiest_session": 1,
+  "input_fingerprint_sha256": "855d0d919079b072ddb760eaacc77f4c8b76a16085d6047ee98ecc9492b67185",
+  "source_projection_sha256": "39b1dbdc79b1835d5be2f25bec7b766e94f4a0a0b3958c0b4fe864dcd066599b",
+  "benchmark_cpp_sha256": "04e37e5081de294e9c2609dd7328b60950fbc29e1330989392b06c2dc0e379da",
+  "run_benchmark_py_sha256": "79ff832f61e41f88a30690f68193ebfc5f30d190c43f9328e9c5f3450a1306e9",
+  "executable_sha256": "48b33d17f8af86774a00a1cda6fbcf7cab4793110cfa1e6b0265dfff833f2299",
+  "total_wall_seconds": 105.5,
+  "sessions": [
+    {
+      "session": 1,
+      "start_utc": "2026-12-18T21:07:46.888384+00:00",
+      "process_elapsed_seconds": 12.592,
+      "system_cpu_busy_percent_during_session": 14.38,
+      "cpu_speed_during_session": {
+        "unit": "% of base clock",
+        "min": 152.965635,
+        "median": 155.770889,
+        "max": 166.855127,
+        "samples": 6
+      },
+      "power": {
+        "on_ac_power": true,
+        "battery_percent": 63
+      },
+      "benchmark_log": "session=1 arrays=305 pinned_logical_cpu=0 warmup_pairs=1 measured_pairs=4 timer_hz=10000000"
+    },
+    {
+      "session": 2,
+      "start_utc": "2026-12-18T21:08:07.482172+00:00",
+      "process_elapsed_seconds": 10.293,
+      "system_cpu_busy_percent_during_session": 9.44,
+      "cpu_speed_during_session": {
+        "unit": "% of base clock",
+        "min": 160.139732,
+        "median": 162.613406,
+        "max": 163.626261,
+        "samples": 5
+      },
+      "power": {
+        "on_ac_power": true,
+        "battery_percent": 63
+      },
+      "benchmark_log": "session=2 arrays=305 pinned_logical_cpu=0 warmup_pairs=1 measured_pairs=4 timer_hz=10000000"
+    },
+    {
+      "session": 3,
+      "start_utc": "2026-12-18T21:08:25.777402+00:00",
+      "process_elapsed_seconds": 10.219,
+      "system_cpu_busy_percent_during_session": 9.03,
+      "cpu_speed_during_session": {
+        "unit": "% of base clock",
+        "min": 159.956989,
+        "median": 163.680638,
+        "max": 166.220171,
+        "samples": 5
+      },
+      "power": {
+        "on_ac_power": true,
+        "battery_percent": 63
+      },
+      "benchmark_log": "session=3 arrays=305 pinned_logical_cpu=0 warmup_pairs=1 measured_pairs=4 timer_hz=10000000"
+    },
+    {
+      "session": 4,
+      "start_utc": "2026-12-18T21:08:43.998724+00:00",
+      "process_elapsed_seconds": 10.184,
+      "system_cpu_busy_percent_during_session": 8.33,
+      "cpu_speed_during_session": {
+        "unit": "% of base clock",
+        "min": 162.023362,
+        "median": 164.255795,
+        "max": 164.889587,
+        "samples": 5
+      },
+      "power": {
+        "on_ac_power": true,
+        "battery_percent": 63
+      },
+      "benchmark_log": "session=4 arrays=305 pinned_logical_cpu=0 warmup_pairs=1 measured_pairs=4 timer_hz=10000000"
+    },
+    {
+      "session": 5,
+      "start_utc": "2026-12-18T21:09:02.185666+00:00",
+      "process_elapsed_seconds": 10.164,
+      "system_cpu_busy_percent_during_session": 10.94,
+      "cpu_speed_during_session": {
+        "unit": "% of base clock",
+        "min": 161.344235,
+        "median": 164.322153,
+        "max": 168.631297,
+        "samples": 5
+      },
+      "power": {
+        "on_ac_power": true,
+        "battery_percent": 63
+      },
+      "benchmark_log": "session=5 arrays=305 pinned_logical_cpu=0 warmup_pairs=1 measured_pairs=4 timer_hz=10000000"
+    }
+  ]
+}

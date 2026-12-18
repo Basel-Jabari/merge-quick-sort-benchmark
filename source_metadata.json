@@ -1,0 +1,16 @@
+{
+  "dataset": "Covertype, Jock Blackard, 1998",
+  "dataset_url": "https://archive.ics.uci.edu/dataset/31/covertype",
+  "download_url": "https://archive.ics.uci.edu/static/public/31/covertype.zip",
+  "doi": "10.24432/C50K5N",
+  "license": "CC BY 4.0",
+  "archive_sha256": "89a975c2457cd48e824238ae43c5a3cb762e42c4b4078d9b44a4514055105f6d",
+  "unmodified_member": "covtype.data.gz",
+  "member_sha256": "614360d0257557dd1792834a85a1cdebfadc3c4f30b011d56afee7ffb5b15771",
+  "projection_sha256": "39b1dbdc79b1835d5be2f25bec7b766e94f4a0a0b3958c0b4fe864dcd066599b",
+  "projection_change": "Kept only the elevation field in original row order and added a header.",
+  "source_rows": 581012,
+  "unique_elevations": 1978,
+  "elevation_min_m": 1859,
+  "elevation_max_m": 3858
+}

@@ -1,0 +1,5 @@
+results/*/_work/
+results/*.zip
+__pycache__/
+*.exe
+benchmark

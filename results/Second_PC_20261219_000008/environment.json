@@ -1,0 +1,108 @@
+{
+  "_note": "Summary copy of the run record. The raw files of this run are added with the full results.",
+  "label": "Second PC",
+  "smoke_test_only": false,
+  "run_started_local": "20261219_000008",
+  "machine": {
+    "os": "Windows-10 (build 19045)",
+    "machine": "AMD64",
+    "logical_cpu_count": 16,
+    "python": "3.12.8",
+    "computer": {
+      "Manufacturer": "ASUS",
+      "Model": "desktop (System Product Name)",
+      "TotalPhysicalMemory": 17026670592
+    },
+    "cpu": {
+      "Name": "11th Gen Intel(R) Core(TM) i7-11700F @ 2.50GHz",
+      "NumberOfCores": 8,
+      "NumberOfLogicalProcessors": 16
+    },
+    "os_detail": {
+      "Caption": "Microsoft Windows 10 Pro",
+      "BuildNumber": "19045"
+    },
+    "power_scheme": "Balanced",
+    "power": {
+      "on_ac_power": true,
+      "battery_percent": null
+    }
+  },
+  "cpu_busy_percent_before_start": 3.09,
+  "compiler": "g++.EXE (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r8) 13.2.0",
+  "compile_flags": [
+    "-std=c++20",
+    "-O3",
+    "-fno-optimize-sibling-calls",
+    "-DNDEBUG",
+    "-Wall",
+    "-Wextra",
+    "-Wpedantic"
+  ],
+  "clock": "QueryPerformanceCounter",
+  "pinned_to_one_logical_cpu": true,
+  "sessions_count": 5,
+  "measured_pairs_per_array_per_session": 4,
+  "warmup_pairs_per_array_per_session": 1,
+  "between_session_pause_seconds": 8,
+  "busiest_session": 4,
+  "input_fingerprint_sha256": "855d0d919079b072ddb760eaacc77f4c8b76a16085d6047ee98ecc9492b67185",
+  "total_wall_seconds": 98.6,
+  "sessions": [
+    {
+      "session": 1,
+      "process_elapsed_seconds": 9.0,
+      "system_cpu_busy_percent_during_session": 9.35,
+      "cpu_speed_during_session": {
+        "unit": "% of base clock",
+        "min": 188.1,
+        "median": 188.2,
+        "max": 188.3
+      }
+    },
+    {
+      "session": 2,
+      "process_elapsed_seconds": 9.0,
+      "system_cpu_busy_percent_during_session": 9.23,
+      "cpu_speed_during_session": {
+        "unit": "% of base clock",
+        "min": 187.3,
+        "median": 188.1,
+        "max": 188.5
+      }
+    },
+    {
+      "session": 3,
+      "process_elapsed_seconds": 8.9,
+      "system_cpu_busy_percent_during_session": 9.1,
+      "cpu_speed_during_session": {
+        "unit": "% of base clock",
+        "min": 188.2,
+        "median": 188.4,
+        "max": 189.1
+      }
+    },
+    {
+      "session": 4,
+      "process_elapsed_seconds": 10.4,
+      "system_cpu_busy_percent_during_session": 9.46,
+      "cpu_speed_during_session": {
+        "unit": "% of base clock",
+        "min": 120.5,
+        "median": 187.7,
+        "max": 188.3
+      }
+    },
+    {
+      "session": 5,
+      "process_elapsed_seconds": 9.0,
+      "system_cpu_busy_percent_during_session": 8.93,
+      "cpu_speed_during_session": {
+        "unit": "% of base clock",
+        "min": 187.5,
+        "median": 188.1,
+        "max": 188.7
+      }
+    }
+  ]
+}
